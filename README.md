@@ -1,6 +1,3 @@
-<img width="350" height="350" alt="image" src="https://github.com/user-attachments/assets/ea6e2566-acff-4cc6-aa6a-00b4bfc70e60" />
+<img width="50" height="50" alt="image" src="https://github.com/user-attachments/assets/9f6ad9dc-9bef-4f54-8098-926c3ab3cea8" />
 
-,, i'll alwayswait for you cuz youremy friend '' 
-m4tt_wazhere fictkin ♡
-
-boi stop spam following me
+i promise ill make an about me very soon. give me a second.
